@@ -1,7 +1,10 @@
 # Grades Management System - USJ
 A Grades Management System for USJ students that calculates weighted grades, mentions, and class statistics.
 
-First-year Data Science student at USJ | Python Level 1 Project
+First-year Data Science student at USJ | Python Level 1 Project.This project was built during my first semester as a Python Level 1 student.
+
+
+
 
 ## Features
 - Calculates weighted average for each student (TPC, Midterm, Final)
@@ -28,6 +31,5 @@ First-year Data Science student at USJ | Python Level 1 Project
 - 60 - 69 : Pass
 - Below 60 : Fail
 
-This project was built during my first semester as a Python Level 1 student.
 ## Author
 Leen Dyab - USJ Student
